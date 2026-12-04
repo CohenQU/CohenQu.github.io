@@ -11,27 +11,11 @@
     "conference": "arXiv:2510.08517",
     "date": "October 2025",
     "abstract": "Many tasks require learned models to strategically gather relevant information over multiple rounds of interaction before actually acting on a task. Strategic information gathering requires models to know not only how to effectively acquire information, but also when to stop gathering information and make a decision, in order to avoid overthinking or getting derailed when acting. In this paper, we formalize this problem and introduce Counterfactuals and Reasoning for Termination (CaRT), an approach for teaching LLMs when to stop seeking information. To appropriately learn when to terminate, CaRT fine-tunes LLMs using counterfactual pairs of trajectories, one where termination is appropriate and a minimally modified version of the same trajectory where it is not. It trains the LLM to explain the rationale for the termination decision in either case via verbal reasoning, and imbues this capability into the base LLM via fine-tuning. We instantiate CaRT in two domains: interactive medical diagnosis and math problem solving. In both domains, we find that CaRT improves the efficiency of information gathering and task success rate compared to other fine-tuning methods.",
-    "arxiv": "https://arxiv.org/abs/2510.08517"
-  },
-  "qu2025rladtrainingllmsdiscover": {
-    "title": "RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems",
-    "authors": [
-      "Yuxiao Qu*",
-      "Anikait Singh*",
-      "Yoonho Lee*",
-      "Amrith Setlur",
-      "Ruslan Salakhutdinov",
-      "Chelsea Finn",
-      "Aviral Kumar"
-    ],
-    "conference": "arXiv:2510.02263",
-    "date": "October 2025",
-    "abstract": "Reasoning requires going beyond pattern matching or memorization of solutions to identify and implement \"algorithmic procedures\" that can be used to deduce answers to hard problems. Doing so requires realizing the most relevant primitives, intermediate results, or shared procedures, and building upon them. While RL post-training on long chains of thought ultimately aims to uncover this kind of algorithmic behavior, most reasoning traces learned by large models fail to consistently capture or reuse procedures, instead drifting into verbose and degenerate exploration. To address more effective reasoning, we introduce reasoning abstractions: concise natural language descriptions of procedural and factual knowledge that guide the model toward learning successful reasoning. We train models to be capable of proposing multiple abstractions given a problem, followed by RL that incentivizes building a solution while using the information provided by these abstractions. This results in a two-player RL training paradigm, abbreviated as RLAD, that jointly trains an abstraction generator and a solution generator. This setup effectively enables structured exploration, decouples learning signals of abstraction proposal and solution generation, and improves generalization to harder problems. We also show that allocating more test-time compute to generating abstractions is more beneficial for performance than generating more solutions at large test budgets, illustrating the role of abstractions in guiding meaningful exploration.",
-    "website": "https://cohenqu.github.io/rlad.github.io/",
-    "arxiv": "https://arxiv.org/abs/2510.02263"
+    "arxiv": "https://arxiv.org/abs/2510.08517",
+    "website": "https://graliuce.github.io/cart-page/"
   },
   "qu2025optimizingtesttimecomputemeta": {
-    "title": "Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning",
+    "title": "Optimizing Test-Time Compute via Meta Reinforcement Finetuning",
     "authors": [
       "Yuxiao Qu*",
       "Matthew Y.R. Yang*",
@@ -41,11 +25,33 @@
       "Ruslan Salakhutdinov",
       "Aviral Kumar"
     ],
-    "conference": "arXiv:2503.07572",
-    "date": "March 2025",
+    "conference": "ICML 2025",
+    "date": "July 2025",
     "abstract": "Training models to effectively use test-time compute is crucial for improving the reasoning performance of LLMs. Current methods mostly do so via fine-tuning on search traces or running RL with 0/1 outcome reward, but do these approaches efficiently utilize test-time compute? Would these approaches continue to scale as the budget improves? In this paper, we try to answer these questions. We formalize the problem of optimizing test-time compute as a meta-reinforcement learning (RL) problem, which provides a principled perspective on spending test-time compute. This perspective enables us to view the long output stream from the LLM as consisting of several episodes run at test time and leads us to use a notion of cumulative regret over output tokens as a way to measure the efficacy of test-time compute. Akin to how RL algorithms can best tradeoff exploration and exploitation over training, minimizing cumulative regret would also provide the best balance between exploration and exploitation in the token stream. While we show that state-of-the-art models do not minimize regret, one can do so by maximizing a dense reward bonus in conjunction with the outcome 0/1 reward RL. This bonus is the ''progress'' made by each subsequent block in the output stream, quantified by the change in the likelihood of eventual success. Using these insights, we develop Meta Reinforcement Fine-Tuning, or MRT, a new class of fine-tuning methods for optimizing test-time compute. MRT leads to a 2-3x relative gain in performance and roughly a 1.5x gain in token efficiency for math reasoning compared to outcome-reward RL.",
     "website": "https://cohenqu.github.io/mrt.github.io/",
     "arxiv": "https://arxiv.org/abs/2503.07572",
-    "code": "https://github.com/CMU-AIRe/MRT"
+    "code": "https://github.com/CMU-AIRe/MRT",
+    "paper": "https://proceedings.mlr.press/v267/qu25g.html"
+  },
+  "webuis@iclr": {
+    "title": "Harnessing Webpage UIs for Text-Rich Visual Understanding",
+    "authors": [
+      "Junpeng Liu",
+      "Tianyue Ou*",
+      "Yifan Song*",
+      "Yuxiao Qu*",
+      "Wai Lam",
+      "Chenyan Xiong",
+      "Wenhu Chen",
+      "Graham Neubig",
+      "Xiang Yue"
+    ],
+    "conference": "ICLR 2025",
+    "date": "April 2025",
+    "abstract": "Text-rich visual understanding-the ability to process environments where dense textual content is integrated with visuals-is crucial for multimodal large language models (MLLMs) to interact effectively with structured environments. To enhance this capability, we propose synthesizing general multimodal instructions from webpage UIs using text-based large language models (LLMs). Despite lacking direct visual input, text-based LLMs are able to process structured text representations from webpage accessibility trees. These instructions are then paired with UI screenshots to train multimodal models. We introduce MultiUI, a dataset containing 7.3 million samples from 1 million websites, covering diverse multimodal tasks and UI layouts. Models trained on MultiUI not only excel in web UI tasks-achieving up to a 48% improvement on VisualWebBench and a 19.1% boost in element accuracy on a web agent dataset Mind2Web-but also generalize surprisingly well to non-web UI tasks and even to non-UI domains, such as document understanding, OCR, and chart interpretation. These results highlight the broad applicability of web UI data for advancing text-rich visual understanding across various scenarios.",
+    "website": "https://neulab.github.io/MultiUI/",
+    "arxiv": "https://arxiv.org/abs/2410.13824",
+    "code": "https://github.com/neulab/multiui",
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/2da53cd1abdae59150e35f4693834f32-Abstract-Conference.html"
   }
 }

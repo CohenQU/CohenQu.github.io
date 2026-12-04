@@ -120,6 +120,11 @@ function embedJSONInHTML(json, year) {
 
     html += "<br />";
 
+    if ("paper" in json[key]) {
+      html += '<a href="' + json[key]["paper"] + '"> Paper </a>';
+      html += "&nbsp;&nbsp;&nbsp;";
+    }
+
     if ("arxiv" in json[key]) {
       var arxiv_ref = json[key]["arxiv"];
       html += "<a href=" + arxiv_ref + "> Arxiv </a>";

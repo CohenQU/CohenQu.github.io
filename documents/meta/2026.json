@@ -1,5 +1,55 @@
 {
-    "wu2026reasoningcachecontinualimprovement": {
+  "qu2026qednano": {
+    "title": "QED-Nano: Teaching a Tiny Model to Prove Hard Theorems",
+    "authors": [
+      "Yuxiao Qu",
+      "Amrith Setlur",
+      "Jasper Dekoninck",
+      "Edward Beeching",
+      "Jia Li",
+      "Ian Wu",
+      "Lewis Tunstall",
+      "Aviral Kumar"
+    ],
+    "conference": "COLM 2026",
+    "date": "October 2026",
+    "abstract": "Summary: QED-Nano is a 4B model for mathematical proof generation. Its training combines supervised distillation, reinforcement learning with rubric-based rewards, and iterative reasoning with a cache. The work shows that a small, openly available model can tackle difficult Olympiad proofs with substantially lower inference costs, and releases models, datasets, and training and evaluation code.",
+    "arxiv": "https://arxiv.org/abs/2604.04898",
+    "paper": "https://proceedings.colm.cc/paper_files/paper/2026/hash/2ef5aa9dab0355642e1895f0e7ef8fa6-Abstract-Conference.html",
+    "code": "https://github.com/CMU-AIRe/QED-Nano",
+    "website": "https://huggingface.co/spaces/lm-provers/qed-nano-blogpost"
+  },
+  "wu2026r3": {
+    "title": "R³: Training Robots to Reason in Natural Language via Reinforcement Learning",
+    "authors": [
+      "Lehong Wu",
+      "Yuxiao Qu",
+      "Zheyuan Hu",
+      "Ivan Zhang",
+      "Limin Wei",
+      "Zackory Erickson",
+      "Aviral Kumar"
+    ],
+    "conference": "CoRL 2026",
+    "date": "2026",
+    "abstract": "Summary: R³ trains vision-language models to reason in natural language before guiding a robot’s low-level actions. Expert reasoning traces initialize the model, followed by reinforcement learning using rubric-based rewards on offline action data. Experiments on Language Table and simulated grocery packing examine how explicit reasoning improves exploration, recovery, and generalization in manipulation tasks.",
+    "arxiv": "https://arxiv.org/abs/2608.26053",
+    "website": "https://robotic-reasoner.github.io/"
+  },
+  "ye2026mirror": {
+    "title": "MIRROR: Learning from the Other View for Multi-Modal Reasoning",
+    "authors": [
+      "Wen Ye",
+      "Yuxiao Qu",
+      "Aviral Kumar",
+      "Xuezhe Ma"
+    ],
+    "conference": "arXiv:2607.21552",
+    "date": "July 2026",
+    "abstract": "Summary: MIRROR uses differences in a model’s performance across textual and visual versions of a problem as a learning signal. For each problem, the strongest view teaches the remaining views through self-distillation combined with reinforcement learning. The work introduces the paired geometry dataset ODA-Data and improves accuracy and consistency across input modalities.",
+    "arxiv": "https://arxiv.org/abs/2607.21552"
+  },
+  "wu2026reasoningcachecontinualimprovement": {
     "title": "Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL",
     "authors": [
       "Ian Wu",
@@ -7,11 +57,92 @@
       "Amrith Setlur",
       "Aviral Kumar"
     ],
-    "conference": "arXiv:2602.03773",
-    "date": "February 2026",
+    "conference": "ICML 2026",
+    "date": "July 2026",
     "abstract": "Large Language Models (LLMs) that can continually improve beyond their training budgets are able to solve increasingly difficult problems by adapting at test time, a property we refer to as extrapolation. However, standard reinforcement learning (RL) operates over fixed problem distributions and training budgets, which limits extrapolation amidst distribution shift at test time. To address this, we introduce RC, an iterative decoding algorithm that replaces standard autoregressive decoding during both training and inference. RC exploits an asymmetry between the response generation and summarization capabilities of LLMs to construct reasoning chains that consistently improve across iterations. Models trained to use RC can extrapolate and continually improve over reasoning horizons more than an order of magnitude longer than those seen during training. Empirically, training a 4B model with RC using a 16k-token training budget improves performance on HMMT 2025 from 40% to nearly 70% with 0.5m tokens at test time, outperforming both comparably sized models and many larger reasoning LLMs. Finally, we also show that models trained with RC can more effectively leverage existing scaffolds to further scale test-time performance, due to the improved summary-conditioned generation abilities learned through training.",
     "arxiv": "https://arxiv.org/abs/2602.03773",
-    "code": "https://github.com/IanYHWu/rc"
+    "code": "https://github.com/IanYHWu/rc",
+    "paper": "https://icml.cc/virtual/2026/poster/64887"
+  },
+  "cheng2026isocompute": {
+    "title": "IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL",
+    "authors": [
+      "Zhoujun Cheng*",
+      "Yutao Xie*",
+      "Yuxiao Qu*",
+      "Amrith Setlur*",
+      "Shibo Hao",
+      "Varad Pimpalkhute",
+      "Tongtong Liang",
+      "Feng Yao",
+      "Zhengzhong Liu",
+      "Eric Xing",
+      "Virginia Smith",
+      "Ruslan Salakhutdinov",
+      "Zhiting Hu",
+      "Taylor Killian",
+      "Aviral Kumar"
+    ],
+    "conference": "ICML 2026",
+    "date": "July 2026",
+    "abstract": "Summary: This work studies how to divide a fixed sampling budget among rollouts per problem, problems per batch, and policy updates during LLM reinforcement learning. Experiments identify predictable changes in the optimal rollout count as compute grows, explain distinct effects on easy and hard problems, and derive practical allocation rules for stable, efficient training.",
+    "arxiv": "https://arxiv.org/abs/2603.12151",
+    "paper": "https://icml.cc/virtual/2026/poster/61333",
+    "website": "https://isocompute.novo.pub/"
+  },
+  "ma2026act2see": {
+    "title": "Act2See: Emergent Active Visual Perception for Video Reasoning",
+    "authors": [
+      "Martin Q. Ma",
+      "Yuxiao Qu",
+      "Aditya Agrawal",
+      "Willis Guo",
+      "Paul Pu Liang",
+      "Ruslan Salakhutdinov",
+      "Louis-Philippe Morency"
+    ],
+    "conference": "CVPR 2026",
+    "date": "2026",
+    "abstract": "Summary: Act2See teaches vision-language models to gather visual evidence while reasoning about videos. Supervised training on verified reasoning traces enables a model to retrieve relevant frames or synthesize hypothetical visual content as needed. Evaluation across video reasoning benchmarks demonstrates the benefits of choosing visual evidence dynamically instead of relying only on an initial set of frames.",
+    "arxiv": "https://arxiv.org/abs/2605.01657",
+    "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Q._Act2See_Emergent_Active_Visual_Perception_for_Video_Reasoning_CVPR_2026_paper.pdf"
+  },
+  "cui2026ixt": {
+    "title": "Introspective X Training: Feedback Conditioning Improves Scaling Across all LLM Training Stages",
+    "authors": [
+      "Brandon Cui",
+      "Ximing Lu",
+      "Jaehun Jung",
+      "Syeda Nahida Akter",
+      "Hyunwoo Kim",
+      "Yuxiao Qu",
+      "David Acuna",
+      "Shrimai Prabhumoye",
+      "Yejin Choi",
+      "Prithviraj Ammanabrolu"
+    ],
+    "conference": "arXiv:2605.20285",
+    "date": "May 2026",
+    "abstract": "Summary: Introspective Training uses a reasoning reward model to annotate training examples with natural-language feedback. Conditioning on this feedback lets models account for data quality throughout training, including pre-training. Experiments with dense language models trained on up to 18 trillion tokens show improved compute efficiency and stronger mathematical and coding performance.",
+    "arxiv": "https://arxiv.org/abs/2605.20285"
+  },
+  "qu2025rladtrainingllmsdiscover": {
+    "title": "RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems",
+    "authors": [
+      "Yuxiao Qu*",
+      "Anikait Singh*",
+      "Yoonho Lee*",
+      "Amrith Setlur",
+      "Ruslan Salakhutdinov",
+      "Chelsea Finn",
+      "Aviral Kumar"
+    ],
+    "conference": "ICLR 2026",
+    "date": "April 2026",
+    "abstract": "Reasoning requires going beyond pattern matching or memorization of solutions to identify and implement \"algorithmic procedures\" that can be used to deduce answers to hard problems. Doing so requires realizing the most relevant primitives, intermediate results, or shared procedures, and building upon them. While RL post-training on long chains of thought ultimately aims to uncover this kind of algorithmic behavior, most reasoning traces learned by large models fail to consistently capture or reuse procedures, instead drifting into verbose and degenerate exploration. To address more effective reasoning, we introduce reasoning abstractions: concise natural language descriptions of procedural and factual knowledge that guide the model toward learning successful reasoning. We train models to be capable of proposing multiple abstractions given a problem, followed by RL that incentivizes building a solution while using the information provided by these abstractions. This results in a two-player RL training paradigm, abbreviated as RLAD, that jointly trains an abstraction generator and a solution generator. This setup effectively enables structured exploration, decouples learning signals of abstraction proposal and solution generation, and improves generalization to harder problems. We also show that allocating more test-time compute to generating abstractions is more beneficial for performance than generating more solutions at large test budgets, illustrating the role of abstractions in guiding meaningful exploration.",
+    "website": "https://cohenqu.github.io/rlad.github.io/",
+    "arxiv": "https://arxiv.org/abs/2510.02263",
+    "paper": "https://openreview.net/forum?id=fvJPjCioeR"
   },
   "qu2026popelearningreasonhard": {
     "title": "POPE: Learning to Reason on Hard Problems via Privileged On-Policy Exploration",
@@ -29,4 +160,3 @@
     "code": "https://github.com/CMU-AIRe/POPE"
   }
 }
-
